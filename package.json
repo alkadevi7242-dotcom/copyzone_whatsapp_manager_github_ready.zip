@@ -1,0 +1,27 @@
+{
+  "name": "copyzone-whatsapp-customer-manager",
+  "version": "1.0.1",
+  "description": "CopyZone WhatsApp customer messaging manager",
+  "main": "src/main.js",
+  "scripts": {
+    "start": "electron .",
+    "dev": "electron .",
+    "dist": "electron-builder",
+    "pack": "electron-builder --dir"
+  },
+  "dependencies": {
+    "xlsx": "^0.18.5"
+  },
+  "devDependencies": {
+    "electron": "^30.0.0",
+    "electron-builder": "^24.13.3"
+  },
+  "build": {
+    "appId": "in.copyzone.whatsappmanager",
+    "productName": "CopyZone WhatsApp Manager",
+    "directories": { "output": "release" },
+    "files": ["src/**/*", "admin/**/*", "docs/**/*", "package.json"],
+    "win": { "target": "nsis" },
+    "nsis": { "oneClick": false, "allowToChangeInstallationDirectory": true }
+  }
+}
